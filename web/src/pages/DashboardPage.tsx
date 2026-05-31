@@ -14,7 +14,14 @@ export function DashboardPage() {
         <Link className="btn" to="/races">Xem cuộc đua</Link>
 
         {session?.user.role === 'OWNER' ? <Link className="btn" to="/horses">Quản lý ngựa</Link> : null}
-        {session?.user.role === 'JOCKEY' ? <Link className="btn" to="/invites">Lời mời điều khiển</Link> : null}
+        {session?.user.role === 'JOCKEY' ? (
+          <>
+            <Link className="btn" to="/invites">Lời mời điều khiển</Link>
+            <Link className="btn" to="/jockey/races">Cuộc đua của tôi</Link>
+            <Link className="btn" to="/jockey/schedule">Lịch thi đấu</Link>
+            <Link className="btn" to="/jockey/results">Kết quả</Link>
+          </>
+        ) : null}
         {session?.user.role === 'SPECTATOR' ? <Link className="btn" to="/predictions">Dự đoán</Link> : null}
         {session?.user.role === 'REFEREE' ? <Link className="btn" to="/referee/races">Trọng tài</Link> : null}
         {session?.user.role === 'ADMIN' ? (

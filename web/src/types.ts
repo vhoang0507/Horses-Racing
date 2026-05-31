@@ -25,7 +25,7 @@ export type Race = {
   tournamentId: string
   name: string
   scheduledAt: string
-  status: 'SCHEDULED' | 'RUNNING' | 'FINISHED'
+  status: 'SCHEDULED' | 'ONGOING' | 'COMPLETED' | 'CANCELLED' | 'RUNNING' | 'FINISHED'
 }
 
 export type Horse = {
@@ -38,7 +38,14 @@ export type Invite = {
   id: string
   horseId: string
   horseName: string
-  status: 'PENDING' | 'ACCEPTED' | 'DECLINED'
+  raceId: string
+  raceName?: string
+  ownerName?: string
+  ownerEmail?: string
+  message?: string
+  status: 'PENDING' | 'ACCEPTED' | 'REJECTED' | 'CANCELLED'
+  expiresAt?: string
+  sentAt?: string
 }
 
 export type Prediction = {

@@ -16,6 +16,11 @@ import { AdminUsersPage } from './pages/AdminUsersPage.tsx'
 import { AdminSchedulingPage } from './pages/AdminSchedulingPage.tsx'
 import { RefereeRacesPage } from './pages/RefereeRacesPage.tsx'
 import { RefereeReportPage } from './pages/RefereeReportPage.tsx'
+import { JockeyRacesPage } from './pages/JockeyRacesPage.tsx'
+import { JockeySchedulePage } from './pages/JockeySchedulePage.tsx'
+import { JockeyResultsPage } from './pages/JockeyResultsPage.tsx'
+import { JockeyProfilePage } from './pages/JockeyProfilePage.tsx'
+import { JockeyRaceDetailPage } from './pages/JockeyRaceDetailPage.tsx'
 import { NotFoundPage } from './pages/NotFoundPage.tsx'
 
 function RequireAuth(props: { children: ReactNode }) {
@@ -43,6 +48,11 @@ const router = createBrowserRouter([
       { path: 'races/:id', element: <RaceDetailPage /> },
       { path: 'horses', element: <HorsesPage /> },
       { path: 'invites', element: <InvitesPage /> },
+      { path: 'jockey/races', element: <JockeyRacesPage /> },
+      { path: 'jockey/races/:raceId', element: <JockeyRaceDetailPage /> },
+      { path: 'jockey/schedule', element: <JockeySchedulePage /> },
+      { path: 'jockey/results', element: <JockeyResultsPage /> },
+      { path: 'jockey/profile', element: <JockeyProfilePage /> },
       { path: 'predictions', element: <PredictionsPage /> },
       { path: 'admin/users', element: <AdminUsersPage /> },
       { path: 'admin/scheduling', element: <AdminSchedulingPage /> },

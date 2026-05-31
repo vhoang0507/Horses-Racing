@@ -9,7 +9,7 @@ function roleNav(role: string) {
   ]
 
   if (role === 'OWNER') return [...common, { to: '/horses', label: 'Horses' }]
-  if (role === 'JOCKEY') return [...common, { to: '/invites', label: 'Invites' }]
+  if (role === 'JOCKEY') return [...common, { to: '/invites', label: 'Invites' }, { to: '/jockey/races', label: 'My Races' }, { to: '/jockey/schedule', label: 'Schedule' }, { to: '/jockey/results', label: 'Results' }, { to: '/jockey/profile', label: 'Profile' }]
   if (role === 'SPECTATOR') return [...common, { to: '/predictions', label: 'Predictions' }]
   if (role === 'REFEREE') return [...common, { to: '/referee/races', label: 'Referee' }]
   if (role === 'ADMIN') return [...common, { to: '/admin/users', label: 'Users' }, { to: '/admin/scheduling', label: 'Scheduling' }]

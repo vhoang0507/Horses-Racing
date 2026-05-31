@@ -25,8 +25,8 @@ export const horses: Horse[] = [
 ]
 
 export const invites: Invite[] = [
-  { id: 'i1', horseId: 'h1', horseName: 'Thunder', status: 'PENDING' },
-  { id: 'i2', horseId: 'h2', horseName: 'Blaze', status: 'ACCEPTED' },
+  { id: 'i1', horseId: 'h1', horseName: 'Thunder', raceId: 'r1', status: 'PENDING' },
+  { id: 'i2', horseId: 'h2', horseName: 'Blaze', raceId: 'r2', status: 'ACCEPTED' },
 ]
 
 export const predictions: Prediction[] = [
